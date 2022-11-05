@@ -64,11 +64,7 @@ When specified, only Builds from those Build Definitions will be observed.
 ##### Summary
 
 When specified, only builds with that particular Build Number will be observed.
-E.g.
-
-"20221102.5"
-
-.
+E.g. "20221102.5".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute-BuildReasons'></a>
 ### BuildReasons `property`
@@ -77,12 +73,7 @@ E.g.
 
 Comma-separated list of reasons for build to be triggered.
 When specified, only builds caused by those reasons will be observed.
-List of allowed values: .
-E.g.
-
-"Manual,PullRequest,Schedule"
-
-.
+E.g. "Manual,PullRequest,Schedule".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute-FromValue'></a>
 ### FromValue `property`
@@ -90,12 +81,7 @@ E.g.
 ##### Summary
 
 When specified, the Function will only be triggered when Build Status changes FROM this value.
-List of allowed values: .
-E.g.
-
-"NotStarted"
-
-.
+E.g. "NotStarted".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute-RepositoryId'></a>
 ### RepositoryId `property`
@@ -103,11 +89,7 @@ E.g.
 ##### Summary
 
 When specified, only builds from that repository will be observed.
-E.g.
-
-"14BAE3DC-067A-4A07-8BA9-1223646C9F44"
-
-.
+E.g. "14BAE3DC-067A-4A07-8BA9-1223646C9F44".
 TODO: needs to be used together with RepositoryType, so doesn't work yet. Replace with RepositoryName.
 
 <a name='P-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute-RequestedFor'></a>
@@ -116,11 +98,7 @@ TODO: needs to be used together with RepositoryType, so doesn't work yet. Replac
 ##### Summary
 
 When specified, only builds triggered by that particular person will be observed.
-E.g.
-
-"john@doe.com"
-
-.
+E.g. "john@doe.com".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute-ToValue'></a>
 ### ToValue `property`
@@ -129,11 +107,7 @@ E.g.
 
 When specified, the Function will only be triggered when Build Status changes TO this value.
 List of allowed values: .
-E.g.
-
-"Completed"
-
-.
+E.g. "Completed".
 
 <a name='T-AzFunc4DevOps-AzureDevOps-GitClientAttribute'></a>
 ## GitClientAttribute `type`
@@ -186,11 +160,7 @@ Currently retries every 1 minute FOREVER. Make sure to handle your exceptions.
 
 When specified, the Function will only be triggered when Pull Request Status changes FROM this value.
 Allowed values: [PullRequestStatusEnum](#T-AzFunc4DevOps-AzureDevOps-PullRequestStatusEnum 'AzFunc4DevOps.AzureDevOps.PullRequestStatusEnum').
-E.g.
-
-"Draft"
-
-.
+E.g. "Draft".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-PullRequestStatusChangedTriggerAttribute-Repository'></a>
 ### Repository `property`
@@ -220,11 +190,7 @@ When specified, only Pull Requests into this Target Branch will be observed.
 
 When specified, the Function will only be triggered when Pull Request Status changes TO this value.
 Allowed values: [PullRequestStatusEnum](#T-AzFunc4DevOps-AzureDevOps-PullRequestStatusEnum 'AzFunc4DevOps.AzureDevOps.PullRequestStatusEnum').
-E.g.
-
-"Completed"
-
-.
+E.g. "Completed".
 
 <a name='T-AzFunc4DevOps-AzureDevOps-PullRequestStatusEnum'></a>
 ## PullRequestStatusEnum `type`
@@ -254,9 +220,8 @@ Currently retries every 1 minute FOREVER. Make sure to handle your exceptions.
 ##### Summary
 
 When specified, only Releases triggered by this user will be observed.
-E.g.
+E.g. "john@doe.com".
 
-"john@doe.com"
 
 <a name='P-AzFunc4DevOps-AzureDevOps-ReleaseCreatedTriggerAttribute-ReleaseDefinitionId'></a>
 ### ReleaseDefinitionId `property`
@@ -354,9 +319,8 @@ Currently retries every 1 minute FOREVER. Make sure to handle your exceptions.
 ##### Summary
 
 When specified, only Releases created by this user will be observed.
-E.g.
+E.g. "john@doe.com".
 
-"john@doe.com"
 
 <a name='P-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusChangedTriggerAttribute-FromValue'></a>
 ### FromValue `property`
@@ -365,11 +329,7 @@ E.g.
 
 When specified, the Function will only be triggered when Release Environment Status changes FROM this value.
 Allowed values: [EnvironmentStatus](#T-Microsoft-VisualStudio-Services-ReleaseManagement-WebApi-EnvironmentStatus 'Microsoft.VisualStudio.Services.ReleaseManagement.WebApi.EnvironmentStatus').
-E.g.
-
-"NotStarted"
-
-.
+E.g. "NotStarted".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusChangedTriggerAttribute-ReleaseDefinitionId'></a>
 ### ReleaseDefinitionId `property`
@@ -391,9 +351,7 @@ When specified, only this particular Release Environment (Stage) will be observe
 ##### Summary
 
 When specified, only Release Environments (Stages) with this particular name will be observed.
-E.g.
-
-"Stage 1"
+E.g. "Stage 1".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusChangedTriggerAttribute-ReleaseFolderPath'></a>
 ### ReleaseFolderPath `property`
@@ -409,11 +367,7 @@ When specified, only Releases from this Folder will be observed.
 
 When specified, the Function will only be triggered when Release Environment Status changes TO this value.
 Allowed values: [EnvironmentStatus](#T-Microsoft-VisualStudio-Services-ReleaseManagement-WebApi-EnvironmentStatus 'Microsoft.VisualStudio.Services.ReleaseManagement.WebApi.EnvironmentStatus').
-E.g.
-
-"Succeeded"
-
-.
+E.g. "Succeeded".
 
 <a name='T-AzFunc4DevOps-AzureDevOps-ReleaseProxy'></a>
 ## ReleaseProxy `type`
@@ -506,9 +460,7 @@ Arbitrary description.
 ##### Summary
 
 Expected result of this step.
-E.g.
-
-"Browser windows opens"
+E.g. "Browser windows opens".
 
 <a name='P-AzFunc4DevOps-AzureDevOps-TestStepProxy-Id'></a>
 ### Id `property`
@@ -538,9 +490,7 @@ Allowed values: [TestStepType](#T-Microsoft-TeamFoundation-TestManagement-WebApi
 ##### Summary
 
 Action text.
-E.g.
-
-"Open browser window"
+E.g. "Open browser window".
 
 <a name='T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute'></a>
 ## TestSuiteAttribute `type`
@@ -657,11 +607,7 @@ Use [WiqlQueryWhereClause](#P-AzFunc4DevOps-AzureDevOps-WorkItemChangedTriggerAt
 ##### Summary
 
 Name of specific Field to watch for changes in.
-E.g.
-
-"System.Title"
-
-.
+E.g. "System.Title".
 When specified, the Function will only be triggered when that Field's value changes.
 
 <a name='P-AzFunc4DevOps-AzureDevOps-WorkItemChangedTriggerAttribute-FromValue'></a>
@@ -686,11 +632,7 @@ When specified, the Function will only be triggered when that Field's value chan
 ##### Summary
 
 WIQL WHERE filter.
-E.g.
-
-"[Work Item Type] = 'User Story'"
-
-.
+E.g. "[Work Item Type] = 'User Story'".
 When specified, the Function will only be triggered for items, that satisfy that filter.
 
 <a name='T-AzFunc4DevOps-AzureDevOps-WorkItemClientAttribute'></a>
@@ -715,11 +657,7 @@ Use [WiqlQueryWhereClause](#P-AzFunc4DevOps-AzureDevOps-WorkItemCreatedTriggerAt
 ##### Summary
 
 WIQL WHERE filter.
-E.g.
-
-"[Work Item Type] = 'User Story'"
-
-.
+E.g. "[Work Item Type] = 'User Story'".
 When specified, the Function will only be triggered for items, that satisfy that filter.
 
 <a name='T-AzFunc4DevOps-AzureDevOps-WorkItemProxy'></a>
@@ -902,7 +840,7 @@ System.WorkItemType field.
 
 ##### Summary
 
-Binds to an IEnumerable<WorkItemProxy>.
+Binds to an IEnumerable of WorkItemProxy.
 Use [WiqlQueryWhereClause](#P-AzFunc4DevOps-AzureDevOps-WorkItemsAttribute-WiqlQueryWhereClause 'AzFunc4DevOps.AzureDevOps.WorkItemsAttribute.WiqlQueryWhereClause') property to specify a WIQL query for items to be returned.
 
 <a name='P-AzFunc4DevOps-AzureDevOps-WorkItemsAttribute-WiqlQueryWhereClause'></a>
@@ -911,8 +849,4 @@ Use [WiqlQueryWhereClause](#P-AzFunc4DevOps-AzureDevOps-WorkItemsAttribute-WiqlQ
 ##### Summary
 
 WIQL WHERE filter for Work Items to be returned.
-E.g.
-
-"[Work Item Type] = 'User Story'"
-
-.
+E.g. "[Work Item Type] = 'User Story'".
