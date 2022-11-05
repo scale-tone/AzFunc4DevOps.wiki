@@ -1,37 +1,4 @@
 
-# Contents
-
-## Triggers
-
-- [BuildStatusChangedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.BuildStatusChangedTriggerAttribute')
-- [PullRequestStatusChangedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-PullRequestStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.PullRequestStatusChangedTriggerAttribute')
-- [PullRequestStatusChangedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-PullRequestStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.PullRequestStatusChangedTriggerAttribute')
-- [ReleaseCreatedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-ReleaseCreatedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseCreatedTriggerAttribute')
-- [ReleaseEnvironmentStatusChangedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentStatusChangedTriggerAttribute')
-- [WorkItemChangedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-WorkItemChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemChangedTriggerAttribute')
-- [WorkItemCreatedTriggerAttribute](#T-AzFunc4DevOps-AzureDevOps-WorkItemCreatedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemCreatedTriggerAttribute')
-
-## Bindings
-
-- [BuildClientAttribute](#T-AzFunc4DevOps-AzureDevOps-BuildClientAttribute 'AzFunc4DevOps.AzureDevOps.BuildClientAttribute')
-- [BuildDefinitionAttribute](#T-AzFunc4DevOps-AzureDevOps-BuildDefinitionAttribute 'AzFunc4DevOps.AzureDevOps.BuildDefinitionAttribute')
-- [GenericProjectBindingAttribute](#T-AzFunc4DevOps-AzureDevOps-GenericProjectBindingAttribute 'AzFunc4DevOps.AzureDevOps.GenericProjectBindingAttribute')
-- [GitClientAttribute](#T-AzFunc4DevOps-AzureDevOps-GitClientAttribute 'AzFunc4DevOps.AzureDevOps.GitClientAttribute')
-- [ProjectAttribute](#T-AzFunc4DevOps-AzureDevOps-ProjectAttribute 'AzFunc4DevOps.AzureDevOps.ProjectAttribute')
-- [ProjectClientAttribute](#T-AzFunc4DevOps-AzureDevOps-ProjectClientAttribute 'AzFunc4DevOps.AzureDevOps.ProjectClientAttribute')
-- [ReleaseClientAttribute](#T-AzFunc4DevOps-AzureDevOps-ReleaseClientAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseClientAttribute')
-- [ReleaseEnvironmentAttribute](#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentAttribute')
-- [ReleaseEnvironmentStatusAttribute](#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentStatusAttribute')
-- [TestCaseAttribute](#T-AzFunc4DevOps-AzureDevOps-TestCaseAttribute 'AzFunc4DevOps.AzureDevOps.TestCaseAttribute')
-- [TestPlanClientAttribute](#T-AzFunc4DevOps-AzureDevOps-TestPlanClientAttribute 'AzFunc4DevOps.AzureDevOps.TestPlanClientAttribute')
-- [TestSuiteAttribute](#T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute 'AzFunc4DevOps.AzureDevOps.TestSuiteAttribute')
-- [VssConnectionAttribute](#T-AzFunc4DevOps-AzureDevOps-VssConnectionAttribute 'AzFunc4DevOps.AzureDevOps.VssConnectionAttribute')
-- [WorkClientAttribute](#T-AzFunc4DevOps-AzureDevOps-WorkClientAttribute 'AzFunc4DevOps.AzureDevOps.WorkClientAttribute')
-- [WorkItemAttribute](#T-AzFunc4DevOps-AzureDevOps-WorkItemAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemAttribute')
-- [WorkItemClientAttribute](#T-AzFunc4DevOps-AzureDevOps-WorkItemClientAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemClientAttribute')
-- [WorkItemsAttribute](#T-AzFunc4DevOps-AzureDevOps-WorkItemsAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemsAttribute')
-
-
 # Reference
 
 
