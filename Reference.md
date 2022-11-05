@@ -1,7 +1,4 @@
 
-# Reference
-
-
 <a name='T-AzFunc4DevOps-AzureDevOps-BuildClientAttribute'></a>
 ## BuildClientAttribute `type`
 
