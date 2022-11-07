@@ -1,0 +1,3 @@
+* `AZFUNC4DEVOPS_AZURE_DEVOPS_ORG_URL` - your Azure DevOps Organization's URL, e.g. `https://dev.azure.com/my-company`.
+* `AZFUNC4DEVOPS_AZURE_DEVOPS_PAT` - Azure DevOps Personal Access Token. Needs to be given all [relevant scopes](https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/oauth?view=azure-devops#scopes).
+* `AZFUNC4DEVOPS_POLL_INTERVAL_IN_SECONDS` - polling interval in seconds. Min 0.1, Max 29. Defaults to 1.
