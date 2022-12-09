@@ -365,8 +365,6 @@ E.g. "Open browser window".
 <a name='T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute'></a>
 ## TestSuiteAttribute `type`
 
-AzFunc4DevOps.AzureDevOps
-
 Binds to a [TestSuiteProxy](#T-AzFunc4DevOps-AzureDevOps-TestSuiteProxy 'AzFunc4DevOps.AzureDevOps.TestSuiteProxy') (a collection of Test Cases).
 Input/Output.
 
