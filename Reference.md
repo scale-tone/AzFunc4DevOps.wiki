@@ -362,6 +362,18 @@ Allowed values: [TestStepType](#T-Microsoft-TeamFoundation-TestManagement-WebApi
 Action text.
 E.g. "Open browser window".
 
+<a name='T-AzFunc4DevOps-AzureDevOps-TestPlanAttribute'></a>
+## TestPlanAttribute `type`
+
+Binds to a [TestPlanProxy](#T-AzFunc4DevOps-AzureDevOps-TestPlanProxy 'AzFunc4DevOps.AzureDevOps.TestPlanProxy') (a collection of Test Cases).
+Input/Output.
+
+<a name='P-AzFunc4DevOps-AzureDevOps-TestPlanAttribute-Id'></a>
+### Id `property`
+
+ID of Test Plan to bind to. Integer number.
+Required.
+
 <a name='T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute'></a>
 ## TestSuiteAttribute `type`
 
