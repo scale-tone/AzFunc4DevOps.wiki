@@ -392,6 +392,18 @@ If not specified, binds to parent Test Plan's Root (aka default) Test Suite.
 ID of parent Test Plan. Integer number.
 Required.
 
+
+<a name='T-AzFunc4DevOps-AzureDevOps-TestPlanProxy'></a>
+## TestPlanProxy `type`
+
+Represents the 'Test Plan' object.
+
+<a name='P-AzFunc4DevOps-AzureDevOps-TestPlanProxy-OriginalJson'></a>
+### OriginalJson `property`
+
+Snapshot of this object, in JSON form. Used for change detection.
+
+
 <a name='T-AzFunc4DevOps-AzureDevOps-TestSuiteProxy'></a>
 ## TestSuiteProxy `type`
 
