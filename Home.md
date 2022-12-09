@@ -22,6 +22,7 @@
 - [ReleaseEnvironment](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentAttribute')
 - [ReleaseEnvironmentStatus](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentStatusAttribute')
 - [TestCase](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestCaseAttribute 'AzFunc4DevOps.AzureDevOps.TestCaseAttribute')
+- [TestPlan](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestPlanAttribute 'AzFunc4DevOps.AzureDevOps.TestPlanAttribute')
 - [TestPlanClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestPlanClientAttribute 'AzFunc4DevOps.AzureDevOps.TestPlanClientAttribute')
 - [TestSuite](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute 'AzFunc4DevOps.AzureDevOps.TestSuiteAttribute')
 - [VssConnection](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-VssConnectionAttribute 'AzFunc4DevOps.AzureDevOps.VssConnectionAttribute')
