@@ -4,7 +4,6 @@
 
 - [BuildStatusChangedTrigger](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-BuildStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.BuildStatusChangedTriggerAttribute')
 - [PullRequestStatusChangedTrigger](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-PullRequestStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.PullRequestStatusChangedTriggerAttribute')
-- [PullRequestStatusChangedTrigger](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-PullRequestStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.PullRequestStatusChangedTriggerAttribute')
 - [ReleaseCreatedTrigger](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseCreatedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseCreatedTriggerAttribute')
 - [ReleaseEnvironmentStatusChangedTrigger](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentStatusChangedTriggerAttribute')
 - [WorkItemChangedTrigger](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkItemChangedTriggerAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemChangedTriggerAttribute')
