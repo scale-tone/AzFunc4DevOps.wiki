@@ -18,36 +18,34 @@
 
 - [BuildClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-BuildClientAttribute 'AzFunc4DevOps.AzureDevOps.BuildClientAttribute') - gives you an instance of [BuildHttpClient](https://learn.microsoft.com/en-us/dotnet/api/microsoft.teamfoundation.build.webapi.buildhttpclient).
 
-- [BuildDefinition](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-BuildDefinitionAttribute 'AzFunc4DevOps.AzureDevOps.BuildDefinitionAttribute')
-
-- [GenericProjectBinding](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-GenericProjectBindingAttribute 'AzFunc4DevOps.AzureDevOps.GenericProjectBindingAttribute')
+- [BuildDefinition](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-BuildDefinitionAttribute 'AzFunc4DevOps.AzureDevOps.BuildDefinitionAttribute') - binds to a [BuildDefinitionProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#builddefinitionproxy-type) by its ID. Input only.
 
 - [GitClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-GitClientAttribute 'AzFunc4DevOps.AzureDevOps.GitClientAttribute') - gives you an instance of [GitHttpClient](https://learn.microsoft.com/en-us/dotnet/api/microsoft.teamfoundation.sourcecontrol.webapi.githttpclient).
 
-- [Project](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ProjectAttribute 'AzFunc4DevOps.AzureDevOps.ProjectAttribute')
+- [Project](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ProjectAttribute 'AzFunc4DevOps.AzureDevOps.ProjectAttribute') - binds to a [ProjectProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#projectproxy-type) by project's name. Input only.
 
 - [ProjectClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ProjectClientAttribute 'AzFunc4DevOps.AzureDevOps.ProjectClientAttribute') - gives you an instance of [ProjectHttpClient](https://learn.microsoft.com/en-us/dotnet/api/microsoft.teamfoundation.core.webapi.projecthttpclient).
 
 - [ReleaseClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseClientAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseClientAttribute') - gives you an instance of [ReleaseHttpClient](https://www.nuget.org/packages/Microsoft.VisualStudio.Services.Release.Client).
 
-- [ReleaseEnvironment](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentAttribute')
+- [ReleaseEnvironment](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentAttribute') - output-only binding for [ReleaseEnvironmentProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#releaseenvironmentproxy-type). Intended for triggering Release Environments (aka Release Stages).
 
-- [ReleaseEnvironmentStatus](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentStatusAttribute')
+- [ReleaseEnvironmentStatus](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-ReleaseEnvironmentStatusAttribute 'AzFunc4DevOps.AzureDevOps.ReleaseEnvironmentStatusAttribute') - output-only binding for [ReleaseEnvironmentStatus](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#releaseenvironmentstatus-type). Intended for triggering Release Environments (aka Release Stages).
 
-- [TestCase](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestCaseAttribute 'AzFunc4DevOps.AzureDevOps.TestCaseAttribute')
+- [TestCase](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestCaseAttribute 'AzFunc4DevOps.AzureDevOps.TestCaseAttribute') - binds to a [TestCaseProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestCaseProxy) (a Work Item with Type = "Test Case"). Input/output.
 
-- [TestPlan](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestPlanAttribute 'AzFunc4DevOps.AzureDevOps.TestPlanAttribute')
+- [TestPlan](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestPlanAttribute 'AzFunc4DevOps.AzureDevOps.TestPlanAttribute') - binds to a [TestPlanProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#testplanproxy-type). Input/output.
 
 - [TestPlanClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestPlanClientAttribute 'AzFunc4DevOps.AzureDevOps.TestPlanClientAttribute') - gives you an instance of [TestPlanHttpClient](https://learn.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.services.testmanagement.testplanning.webapi.testplanhttpclient).
 
-- [TestSuite](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute 'AzFunc4DevOps.AzureDevOps.TestSuiteAttribute')
+- [TestSuite](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-TestSuiteAttribute 'AzFunc4DevOps.AzureDevOps.TestSuiteAttribute') - binds to a [TestSuiteProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#testsuiteproxy-type) (a collection of Test Cases). Input/output.
 
 - [VssConnection](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-VssConnectionAttribute 'AzFunc4DevOps.AzureDevOps.VssConnectionAttribute') - gives you an instance of [VssConnection](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2013/dn245455(v=vs.120)).
 
 - [WorkClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkClientAttribute 'AzFunc4DevOps.AzureDevOps.WorkClientAttribute') - gives you an instance of [WorkHttpClient](https://learn.microsoft.com/en-us/dotnet/api/microsoft.teamfoundation.work.webapi.workhttpclient).
 
-- [WorkItem](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkItemAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemAttribute')
+- [WorkItem](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkItemAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemAttribute') - binds to a [WorkItemProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#workitemproxy-type) (a generic Work Item instance). Input/output.
 
 - [WorkItemClient](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkItemClientAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemClientAttribute') - gives you an instance of [WorkItemTrackingHttpClient](https://learn.microsoft.com/en-us/dotnet/api/microsoft.teamfoundation.workitemtracking.webapi.workitemtrackinghttpclient).
 
-- [WorkItems](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkItemsAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemsAttribute')
+- [WorkItems](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#T-AzFunc4DevOps-AzureDevOps-WorkItemsAttribute 'AzFunc4DevOps.AzureDevOps.WorkItemsAttribute') - binds to an IEnumerable<[WorkItemProxy](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#workitemproxy-type)>. Allows to query for Work Items with a [WIQL query](https://github.com/scale-tone/AzFunc4DevOps/wiki/Reference#wiqlquerywhereclause-property-2). Input only.
